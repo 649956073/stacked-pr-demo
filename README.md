@@ -24,8 +24,8 @@
 
 ## 页面截图
 
-下图为 GitHub 官方的 **Stack map** 界面示例。本仓库的两层关系可在 [PR #2](https://github.com/649956073/stacked-pr-demo/pull/2) 查看。[截图来源](https://blog.github.com/changelog/2026-07-30-stacked-pull-requests-are-now-in-public-preview/)
+下图来自本仓库的 [PR #2](https://github.com/649956073/stacked-pr-demo/pull/2)。点击标题下方的 **2/2**，即可展开 **Stack #3**，看到下层 PR #1、上层 PR #2 和最终目标分支 `dev`。
 
-![GitHub 官方截图，PR 详情页中的 Stack map](https://blog.github.com/media/changelog/stacked-pull-requests-are-now-in-public-preview/0937148e-b9fd-4f5c-849a-8bc4499ea838.png)
+![本仓库 PR #2 展开的 Stack #3，显示两条 PR 和 dev 分支](docs/screenshots/stack-map.jpg)
 
 如需对照同一目标分支上等待合入的 PR，参见 [Merge Queue 演示](https://github.com/649956073/merge-queue-demo#readme)。
